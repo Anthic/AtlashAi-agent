@@ -1,5 +1,4 @@
 # Secrets — NEVER commit
-.env
 *.env.*
 
 # Python cache
@@ -22,9 +21,10 @@ data/
 test_api.py
 
 # IDE
-.vscode/
 .idea/
 
 # OS
 .DS_Store
 Thumbs.db
+config.bat
+node_modules
