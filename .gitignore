@@ -29,5 +29,4 @@ Thumbs.db
 
 # Keys / certificates — NEVER commit
 *.pem
-config.bat
 node_modules
