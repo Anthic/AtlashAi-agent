@@ -26,5 +26,4 @@ test_api.py
 # OS
 .DS_Store
 Thumbs.db
-config.bat
 node_modules
